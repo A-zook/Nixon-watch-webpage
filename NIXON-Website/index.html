@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIXON - Premium Watches</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- Navigation Header -->
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>NIXON</h1>
+                    <span class="tagline">PREMIUM TIMEPIECES</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" data-category="mens">MEN'S</a></li>
+                    <li><a href="#" data-category="womens">WOMEN'S</a></li>
+                    <li><a href="#" data-category="sport">SPORT</a></li>
+                    <li><a href="#" data-category="luxury">LUXURY</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <button class="cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></button>
+                    <button class="login-btn">LOGIN</button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Panel -->
+            <div class="left-panel">
+                <div class="watch-info active" data-watch="0">
+                    <div class="watch-category">MEN'S COLLECTION</div>
+                    <h2 class="watch-name">THE SENTRY</h2>
+                    <div class="watch-details">
+                        <div class="size-info">
+                            <span class="size-label">42MM</span>
+                            <div class="size-options">
+                                <button class="size-btn active">38MM</button>
+                                <button class="size-btn">42MM</button>
+                                <button class="size-btn">45MM</button>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <h3>PRECISION CRAFTED</h3>
+                            <p>Swiss movement with stainless steel case and premium leather strap. Water resistant to 100 meters.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="watch-info" data-watch="1">
+                    <div class="watch-category">SPORT COLLECTION</div>
+                    <h2 class="watch-name">THE UNIT</h2>
+                    <div class="watch-details">
+                        <div class="size-info">
+                            <span class="size-label">44MM</span>
+                            <div class="size-options">
+                                <button class="size-btn">40MM</button>
+                                <button class="size-btn active">44MM</button>
+                                <button class="size-btn">48MM</button>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <h3>DIGITAL PRECISION</h3>
+                            <p>Multi-function digital display with chronograph, alarm, and world time. Built for adventure.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="watch-info" data-watch="2">
+                    <div class="watch-category">WOMEN'S COLLECTION</div>
+                    <h2 class="watch-name">THE KENSINGTON</h2>
+                    <div class="watch-details">
+                        <div class="size-info">
+                            <span class="size-label">37MM</span>
+                            <div class="size-options">
+                                <button class="size-btn">32MM</button>
+                                <button class="size-btn active">37MM</button>
+                                <button class="size-btn">40MM</button>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <h3>ELEGANT DESIGN</h3>
+                            <p>Rose gold plated case with crystal markers and genuine leather band. Timeless sophistication.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="watch-info" data-watch="3">
+                    <div class="watch-category">LUXURY COLLECTION</div>
+                    <h2 class="watch-name">THE DIPLOMAT</h2>
+                    <div class="watch-details">
+                        <div class="size-info">
+                            <span class="size-label">40MM</span>
+                            <div class="size-options">
+                                <button class="size-btn">38MM</button>
+                                <button class="size-btn active">40MM</button>
+                                <button class="size-btn">42MM</button>
+                            </div>
+                        </div>
+                        <div class="features">
+                            <h3>PREMIUM LUXURY</h3>
+                            <p>18k gold case with sapphire crystal and Italian leather. Limited edition craftsmanship.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="right-panel">
+                <div class="carousel-container">
+                    <div class="watch-carousel">
+                        <div class="watch-slide active" data-watch="0">
+                            <div class="watch-image">
+                                <img src="images/w3.png" alt="Nixon Sentry Watch">
+                                <div class="watch-glow"></div>
+                            </div>
+                            <div class="price-section">
+                                <span class="price">$325.00</span>
+                                <button class="add-to-cart">ADD TO CART</button>
+                            </div>
+                        </div>
+
+                        <div class="watch-slide" data-watch="1">
+                            <div class="watch-image">
+                                <img src="images/w4.png" alt="Nixon Unit Watch">
+                                <div class="watch-glow"></div>
+                            </div>
+                            <div class="price-section">
+                                <span class="price">$275.00</span>
+                                <button class="add-to-cart">ADD TO CART</button>
+                            </div>
+                        </div>
+
+                        <div class="watch-slide" data-watch="2">
+                            <div class="watch-image">
+                                <img src="images/nixon-2.png" alt="Nixon Kensington Watch">
+                                <div class="watch-glow"></div>
+                            </div>
+                            <div class="price-section">
+                                <span class="price">$285.00</span>
+                                <button class="add-to-cart">ADD TO CART</button>
+                            </div>
+                        </div>
+
+                        <div class="watch-slide" data-watch="3">
+                            <div class="watch-image">
+                                <img src="images/nixon-3.png" alt="Nixon Diplomat Watch">
+                                <div class="watch-glow"></div>
+                            </div>
+                            <div class="price-section">
+                                <span class="price">$895.00</span>
+                                <button class="add-to-cart">ADD TO CART</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Navigation -->
+                    <div class="carousel-nav">
+                        <button class="nav-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                        <div class="carousel-dots">
+                            <button class="dot active" data-slide="0">01</button>
+                            <button class="dot" data-slide="1">02</button>
+                            <button class="dot" data-slide="2">03</button>
+                            <button class="dot" data-slide="3">04</button>
+                        </div>
+                        <button class="nav-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Auto-play indicator -->
+                <div class="auto-play-indicator">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Cart Modal -->
+        <div class="cart-modal" id="cartModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Shopping Cart</h2>
+                    <button class="close-btn" id="closeCart"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="cart-items" id="cartItems">
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <p>Your cart is empty</p>
+                        <span>Add some watches to get started</span>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total: <strong id="cartTotal">$0.00</strong></span>
+                    </div>
+                    <button class="checkout-btn" id="checkoutBtn">CHECKOUT</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Modal -->
+        <div class="login-modal" id="loginModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Welcome Back</h2>
+                    <button class="close-btn" id="closeLogin"><i class="fas fa-times"></i></button>
+                </div>
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="login-submit-btn">LOGIN</button>
+                    <div class="form-links">
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                        <a href="#" class="create-account">Create Account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Background Animation -->
+        <div class="bg-animation">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
